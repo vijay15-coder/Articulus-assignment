@@ -1,0 +1,19 @@
+# Visual Studio build artifacts & user files
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+*.obj
+*.pdb
+*.ilk
+*.tlog/
+*.lastbuildstate
+*.unsuccessfulbuild
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.ipch
+*.VC.db
+*.exe
